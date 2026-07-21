@@ -28,6 +28,7 @@ builder.add_node(GENERATE, generation_node)
 builder.add_node(REFLECT, reflection_node)
 builder.set_entry_point(GENERATE)
 
+
 def should_continue(state: MessageGraph):
     if len(state["messages"]) > 6:
         return END
